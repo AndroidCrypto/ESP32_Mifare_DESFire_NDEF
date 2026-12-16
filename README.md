@@ -4,7 +4,7 @@ This repository provides example sketches and documentation for using MIFARE DES
 
 This repository accompanies the article **Mastering NDEF on Mifare DESFire EVx NFC Cards with an ESP32** published on Medium: [soon]
 
-The full tutorial is also available directly in this repository as a Markdown Version: `Mifare_DESFire_EVx_NDEF_Tutorial_EN.md`.
+The full tutorial is also available directly in this repository as a [Markdown Version](Mifare_DESFire_EVx_NDEF_Tutorial_EN.md).
 
 ## Prerequisites & Related Repositories
 
