@@ -2,6 +2,10 @@
 
 This repository provides example sketches and documentation for using MIFARE DESFire EV1, EV2, and EV3 smartcards as NFC Forum Type 4 NDEF tags on ESP32 and ESP32-S3 boards.
 
+This repository accompanies the article **Mastering NDEF on Mifare DESFire EVx NFC Cards with an ESP32** published on Medium: [soon]
+
+The full tutorial is also available directly in this repository as a Markdown Version: `Mifare_DESFire_EVx_NDEF_Tutorial_EN.md`.
+
 ## Prerequisites & Related Repositories
 
 - **Core Library:** Requires the [DESFire_AC Library](https://github.com) (`v1.0.1` or newer).
