@@ -1,2 +1,2 @@
-# ESP32_Mifare_DESFire_NDEF
+# ESP32 Mifare DESFire NDEF
 x
